@@ -19,8 +19,8 @@ export default function Home() {
         <div className="hero-in">
           <div className="hero-copy">
             <h1 className="rise">Loans up to <span className="nb">TZS 250,000,000</span> <span className="nb">in 24 hours</span></h1>
-            <p className="lede rise d1">For teachers and nurses, retirees and business owners across Tanzania. Interest is 3.5% a month on the reducing balance, so it falls with every instalment.</p>
-            <div className="row rise d2"><Btn href="/apply">Apply for a loan</Btn><Link href="/calculator" className="btn2">Loan calculator</Link></div>
+            <p className="lede rise d1">For employees, retirees and businesses, at 3.5% a month on what you still owe.</p>
+            <div className="row hero-cta rise d2"><Btn href="/apply">Apply now</Btn><Link href="/calculator" className="btn2">Calculator</Link></div>
           </div>
           <Promos />
         </div>
