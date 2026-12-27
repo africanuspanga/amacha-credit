@@ -17,6 +17,7 @@ export const company = {
   hours: [["Monday to Friday", "8:00 to 17:00"], ["Saturday", "8:00 to 14:00"], ["Sunday", "Closed"]],
   licence: "MSP2-0053",
   registration: "76663",
+  map: "https://maps.app.goo.gl/m6njPnospKVyqFBS7",
   ess: "https://ess.utumishi.go.tz/sessions/signin",
   social: {
     Facebook: "https://www.facebook.com/amachacredits/",

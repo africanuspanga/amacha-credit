@@ -1,6 +1,6 @@
 # Amacha Credit website concept
 
-A design concept for Amacha Credit, a microfinance company in Tanzania. It is not the official website. The forms do not send or store anything, and search engines are asked not to index it.
+A design concept for Amacha Credit, a microfinance company in Tanzania. It is not the official website. The application and contact forms do not send or store anything, and search engines are asked not to index it.
 
 ## Run it
 

@@ -48,7 +48,7 @@ export default function Home() {
       </section>
 
       <section className="section wrap">
-        <div className="ess sun">
+        <div className="ess soft on-light">
           <div className="head" style={{ margin: 0 }}>
             <h2>Work for the Government? Apply from the ESS portal</h2>
             <p className="lede">Amacha Credit is listed in e-Mkopo. Sign in with your check number, choose us and send your request without visiting a branch.</p>

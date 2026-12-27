@@ -11,7 +11,7 @@ export function Footer() {
         <div className="foot-grid">
           <div style={{ display: "grid", gap: 20, alignContent: "start", justifyItems: "start" }}>
             <Image className="foot-logo" src="/img/logo-dark.webp" alt="Amacha Credit" width={535} height={369} sizes="140px" />
-            <p style={{ maxWidth: "24em" }}>{company.address.join(", ")}</p>
+            <a style={{ maxWidth: "24em" }} href={company.map} target="_blank" rel="noopener noreferrer" aria-label={`${company.address.join(", ")}. Open in Google Maps`}>{company.address.join(", ")}</a>
             <OpenNow />
           </div>
           <div><h4>Loans</h4><ul>
@@ -31,12 +31,11 @@ export function Footer() {
           </ul></div>
         </div>
         <div className="foot-end">
-          <span>© 2026 {company.legal}. Licensed by the Bank of Tanzania, {company.licence}</span>
+          <span>© 2027 {company.legal}. Licensed by the Bank of Tanzania, {company.licence}</span>
           <span className="row" style={{ gap: 20 }}>
             {Object.entries(company.social).map(([n, u]) => <a key={n} href={u} target="_blank" rel="noopener noreferrer">{n}</a>)}
             <Link href="/legal/privacy">Privacy</Link><Link href="/legal/terms">Terms</Link><Link href="/legal/dmca">DMCA</Link>
           </span>
-          <span style={{ flexBasis: "100%" }}>Design concept prepared for Amacha Credit. This is not the official website, and forms here do not send or store anything</span>
         </div>
       </div>
     </footer>

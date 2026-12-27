@@ -38,7 +38,7 @@ ESS steps: ${essSteps.map((s, i) => `${i + 1}) ${s[0]}`).join("; ")}. Portal: ${
 
 COMPANY
 Registered 28 May 2010 (No. ${company.registration}). Started in Njombe with one branch, now ${branches.length} listed branches. Bank of Tanzania licence ${company.licence}. Named The Best Microfinance for Financial Inclusion in Africa 2025 by the Africa Banking and Insurance Awards. More than 15,000 borrowers. MD and CEO: Anthony M. Maboto.
-Head office: ${company.address.join(", ")}. Marketing ${company.marketingPhone}, reception ${company.receptionPhone}, ${company.email}. Hours: Mon-Fri 8:00-17:00, Sat 8:00-14:00, Sun closed.
+Head office: ${company.address.join(", ")}. Google Maps: [Amacha Credit on Google Maps](${company.map}), give this link when asked for directions to head office. Marketing ${company.marketingPhone}, reception ${company.receptionPhone}, ${company.email}. Hours: Mon-Fri 8:00-17:00, Sat 8:00-14:00, Sun closed.
 Branches: ${branches.map((b) => b.name).join(", ")}.
 Complaints: 1) call or visit the branch, answer within 14 working days; 2) then email ${company.complaintsEmail} and call ${company.marketingPhone}, resolved within 7 working days; 3) then write to the Bank of Tanzania. Free of charge. Explain these steps whenever someone has a complaint. In Swahili use this wording: "1) Piga simu au tembelea tawi lako, utajibiwa ndani ya siku 14 za kazi. 2) Usiporidhika, tuma barua pepe kwa ${company.complaintsEmail} na upige ${company.marketingPhone}, suala litatatuliwa ndani ya siku 7 za kazi. 3) Ukiwa bado hujaridhika, andikia Benki Kuu ya Tanzania. Huduma hii ni bure."
 

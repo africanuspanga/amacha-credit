@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { company, tel } from "@/lib/company";
 
-const links = [["Loans", "/loans"], ["Calculator", "/calculator"], ["ESS", "/ess"], ["Branches", "/branches"], ["About", "/about"], ["Help", "/faqs"], ["Contact", "/contact"]];
+const links = [["Home", "/"], ["Loans", "/loans"], ["Calculator", "/calculator"], ["ESS", "/ess"], ["Branches", "/branches"], ["About", "/about"], ["Contact", "/contact"]];
 const Logo = () => <Link href="/" className="logo"><Image src="/img/logo-dark.webp" alt="Amacha Credit home" width={535} height={369} sizes="80px" loading="eager" /></Link>;
 
 export function Header() {
@@ -24,7 +24,7 @@ export function Header() {
     <header className="site-head">
       <Logo />
       <nav className="nav" aria-label="Main">
-        {links.map(([l, h]) => <Link key={h} href={h} aria-current={path.startsWith(h) ? "page" : undefined}>{l}</Link>)}
+        {links.map(([l, h]) => <Link key={h} href={h} aria-current={(h === "/" ? path === "/" : path.startsWith(h)) ? "page" : undefined}>{l}</Link>)}
       </nav>
       <div className="head-cta">
         <a href={tel(company.marketingPhone)} className="num">{company.marketingPhone}</a>

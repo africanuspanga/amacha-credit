@@ -19,7 +19,7 @@ export default async function BranchPage({ params }: P) {
   return (
     <>
       <PageHead title={`${b.name} branch`} intro={b.address.join(", ") || "Call the branch for directions."}>
-        <div className="row"><a className="btn2 primary num" href={tel(b.phones[0])}>Call {phone(b.phones[0])}</a><a className="btn2" target="_blank" rel="noopener noreferrer" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`Amacha Credit ${b.name} Tanzania`)}`}>Open in Google Maps</a></div>
+        <div className="row"><a className="btn2 primary num" href={tel(b.phones[0])}>Call {phone(b.phones[0])}</a><a className="btn2" target="_blank" rel="noopener noreferrer" href={b.slug === "corporate" ? company.map : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`Amacha Credit ${b.name} Tanzania`)}`}>Open in Google Maps</a></div>
       </PageHead>
       <section className="section wrap two">
         <div style={{ display: "grid", gap: 32 }}>

@@ -120,7 +120,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
 
 /* ess */
 .ess{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);background:var(--orange);color:var(--on-orange);border-radius:28px;padding:clamp(24px,5vw,72px);align-items:center}
-.ess .steps li{border-color:rgba(29,11,3,.24)}.ess .steps li::before,.ess .steps span{color:inherit}
+.ess.soft{background:var(--mist);color:var(--ink)}
 .steps{counter-reset:s;display:grid}
 .steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:4px 12px;padding:18px 0;border-top:1px solid var(--line)}
 .steps li:last-child{border-bottom:1px solid var(--line)}
@@ -172,6 +172,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
 /* chat */
 .fab{position:fixed;right:20px;bottom:20px;z-index:40;height:60px;padding:0 22px 0 8px;border-radius:20px;background:var(--orange);color:var(--on-orange);border:2px solid #fff;display:flex;align-items:center;gap:10px;font-weight:500;box-shadow:0 12px 32px rgba(6,32,48,.28);transition:background-color .15s}
 .fab:hover{background:var(--orange-h)}
+@media (prefers-reduced-motion:no-preference){.fab{animation:nudge 2.4s ease-in-out infinite}.fab:hover,.fab:focus-visible{animation-play-state:paused}@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}}
 .logo-plate{display:grid;place-items:center;flex:none;width:60px;height:44px;border-radius:12px;background:#fff}.logo-plate img{width:48px;height:auto}
 .chat-win{position:fixed;right:20px;bottom:20px;z-index:50;width:min(420px,calc(100vw - 24px));height:min(700px,calc(100dvh - 40px));border-radius:24px;overflow:hidden;box-shadow:0 24px 80px rgba(6,32,48,.32);border:1px solid var(--line)}
 @media (prefers-reduced-motion:no-preference){.chat-win{animation:rise .22s var(--ease)}}
