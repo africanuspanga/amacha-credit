@@ -12,8 +12,8 @@ export default function Ess() {
       <section className="section wrap two">
         <div className="sticky" style={{ display: "grid", gap: 24 }}>
           <h2>Five steps, start to finish</h2>
-          <Image src="/img/team/maureen-mlula.webp" alt="Maureen Mlula" width={640} height={800} sizes="260px" style={{ width: 240, borderRadius: 18 }} />
-          <p style={{ color: "var(--ink-2)" }}>Maureen Mlula leads our ESS team. If a step doesn’t work, call and we will go through it with you.</p>
+          <div className="lead-person"><Image src="/img/team/maureen-mlula.webp" alt="Maureen Mlula" width={640} height={800} sizes="260px" />
+          <p>Maureen Mlula leads our ESS team. If a step doesn’t work, call and we will go through it with you.</p></div>
         </div>
         <div>
           <ol className="steps">{essSteps.map(([t, d]) => <li key={t}><b style={{ fontSize: 20 }}>{t}</b><span style={{ fontSize: 17 }}>{d}</span></li>)}</ol>

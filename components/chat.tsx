@@ -198,6 +198,24 @@ export function ChatWidget() {
     addEventListener("keydown", esc);
     return () => removeEventListener("keydown", esc);
   }, [open, setOpen]);
+  // Phones: hold the page still behind the chat, and keep the text box above the on-screen keyboard.
+  useEffect(() => {
+    const vv = window.visualViewport;
+    if (!open || !matchMedia("(max-width:720px), (max-height:500px)").matches) return;
+    const root = document.documentElement;
+    const fit = () => { if (vv) { root.style.setProperty("--chat-h", `${vv.height}px`); root.style.setProperty("--chat-y", `${vv.offsetTop}px`); } };
+    fit();
+    vv?.addEventListener("resize", fit);
+    vv?.addEventListener("scroll", fit);
+    document.body.style.overflow = "hidden";
+    return () => {
+      vv?.removeEventListener("resize", fit);
+      vv?.removeEventListener("scroll", fit);
+      document.body.style.overflow = "";
+      root.style.removeProperty("--chat-h");
+      root.style.removeProperty("--chat-y");
+    };
+  }, [open, path]);
   if (path === "/assistant") return null;
   return open
     ? <div className="chat-win" role="dialog" aria-label="Amacha assistant"><Chat onClose={() => setOpen(false)} /></div>
@@ -209,7 +227,7 @@ export function AskBox() {
   const [v, setV] = useState("");
   const go = (t: string) => { if (!t.trim() || busy) return; setOpen(true); send(t); setV(""); };
   return (
-    <div style={{ display: "grid", gap: 16 }}>
+    <div className="ask">
       <form className="ask-form" onSubmit={(e) => { e.preventDefault(); go(v); }}>
         <input value={v} onChange={(e) => setV(e.target.value)} placeholder="Nataka kukopa TZS 2,000,000" aria-label="Ask the assistant" maxLength={1000} />
         <button className="send" disabled={!v.trim() || busy} aria-label="Send"><ArrowUp size={20} strokeWidth={2} /></button>

@@ -24,7 +24,7 @@ export default async function BranchPage({ params }: P) {
       <section className="section wrap two">
         <div style={{ display: "grid", gap: 32 }}>
           <div className="summary num"><OpenNow /><dl>{company.hours.map(([d, h]) => <div key={d}><dt>{d}</dt><dd>{h}</dd></div>)}</dl><dl>{b.phones.map((p) => <div key={p}><dt>Phone</dt><dd><a href={tel(p)}>{phone(p)}</a></dd></div>)}<div><dt>Email</dt><dd style={{ overflowWrap: "anywhere" }}><a href={`mailto:${b.email}`}>{b.email}</a></dd></div></dl></div>
-          <div><h3 style={{ marginBottom: 12 }}>Closest other branches</h3><ul style={{ display: "grid", gap: 8 }}>{near.map(({ x }) => <li key={x.slug}><Link className="link" href={`/branches/${x.slug}`}>{x.name}</Link>, {x.region}</li>)}</ul></div>
+          <div><h3 style={{ marginBottom: 12 }}>Closest other branches</h3><ul className="near">{near.map(({ x }) => <li key={x.slug}><Link className="link" href={`/branches/${x.slug}`}>{x.name}</Link>, {x.region}</li>)}</ul></div>
         </div>
         <div><h2 style={{ marginBottom: 28 }}>Write to the branch</h2><ContactForm to={`the ${b.name} branch`} /></div>
       </section>

@@ -305,6 +305,8 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
 
 body:has(.menu) .fab{display:none}
 
+.lead-person{display:grid;gap:24px;color:var(--ink-2)}.lead-person img{width:240px;border-radius:18px}
+
 /* hero */
 .hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);padding-inline:clamp(20px,4vw,56px);max-width:1560px;margin-inline:auto}
 .hero-copy{padding-block:clamp(40px,6vw,96px);display:grid;gap:28px;align-content:center;justify-items:start}
@@ -384,7 +386,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:right;
   .form .pair,.opts,.apply{grid-template-columns:1fr}.progress{font-size:13px}
   .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px;overflow-wrap:anywhere}.foot-grid>:first-child{grid-column:1/-1}
   .faq summary{font-size:17px}.faq details p{padding-right:0}
-  .chat-win{inset:0;width:100%;height:100dvh;border-radius:0;border:0}.fab{right:12px;bottom:12px;height:54px;padding:0 16px 0 6px;border-radius:18px;gap:8px;font-size:16px}.fab .logo-plate{width:50px;height:40px}.fab .logo-plate img{width:40px}
+  .chat-win{inset:var(--chat-y,0px) 0 auto;width:100%;height:var(--chat-h,100dvh);border-radius:0;border:0}.fab{right:12px;bottom:12px;height:54px;padding:0 16px 0 6px;border-radius:18px;gap:8px;font-size:16px}.fab .logo-plate{width:50px;height:40px}.fab .logo-plate img{width:40px}
   .assistant-page{padding:0 8px 8px;height:calc(100dvh - 100px);min-height:0}
 }
 @media (max-width:1240px){.head-cta>a.num{display:none}.site-head{gap:16px}.nav a{padding:8px 12px}}
@@ -407,3 +409,46 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:right;
   th,td{padding-left:8px;font-size:14px}.rates th,.rates td{font-size:16px}
   .foot-end{padding-bottom:56px}
 }
+
+/* phones: comfortable tap areas, tidy buttons and rows */
+@media (max-width:900px){
+  .modes button{text-wrap:balance}
+  .foot li{margin-bottom:0}.foot li a{display:flex;align-items:center;min-height:40px}.foot h4{margin-bottom:6px}
+  .foot-end .row{gap:0 20px!important}.foot-end .row a{display:inline-flex;align-items:center;min-height:40px}
+  .summary dd a{display:inline-flex;align-items:center;min-height:40px;margin-block:-8px}
+  .region .link,.region a.num{display:inline-flex;align-items:center;min-height:40px}
+  .b-card .row a,.card .row a{display:inline-flex;align-items:center;min-height:40px}.b-card .row{gap:0 20px!important}
+}
+@media (max-width:720px){
+  .foot-grid>:last-child{grid-column:1/-1}.foot-grid>:last-child ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+  .foot li:has(a[href^="mailto"]){grid-column:1/-1;order:-1}.foot-end{padding-bottom:64px}
+  .others a{grid-template-columns:minmax(0,1fr) 44px;gap:2px 16px;padding:18px 0}.others a>*{grid-column:1}.others a .circ{grid-column:2;grid-row:1/span 3;align-self:center}
+  .team>:first-child{grid-column:1/-1}.team>:first-child img{aspect-ratio:1/1;object-fit:cover;object-position:50% 0}
+  .lead-person{grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:center}.lead-person img{width:112px}
+  body:has(.f :is(input,select,textarea):focus,.amount input:focus,.search input:focus,.ask-form input:focus) .fab{display:none}
+}
+@media (max-width:480px){
+  :is(.cta-copy,.page-in,.copy,.calc-end)>.row{width:100%;gap:10px}
+  :is(.cta-copy,.page-in,.copy,.calc-end)>.row>*{flex:1 1 100%}
+  :is(.cta-copy,.page-in,.copy,.calc-end)>.row>.btn>span:first-child{flex:1;justify-content:center}
+}
+.near{display:grid;gap:8px}
+@media (max-width:900px){
+  .near{gap:0}.near .link,.head>.link,.head-row>.link,p>.link:only-child{display:inline-flex;align-items:center;min-height:40px}
+  .rates td{padding-block:4px!important}.rates .link{display:inline-flex;align-items:center;min-height:40px}
+  .amount input{height:40px}
+}
+@media (max-width:360px){
+  .calc details{overflow-x:auto}.calc details table{font-size:13px;letter-spacing:-.01em}.calc details :is(th,td){padding-inline:0 4px}.calc details :is(th,td):last-child{padding-right:0}
+}
+.ask{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}.sample,.ask-form{min-width:0}.ask-form .send{flex:none}
+.summary .big,.card .big{white-space:nowrap}
+/* same dropdown in every browser, Safari draws its own otherwise */
+.f select{appearance:none;-webkit-appearance:none;padding-right:40px;text-overflow:ellipsis;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%23062030' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center}
+@media (max-width:360px){.summary .big{font-size:30px}.section:has(.sample){overflow-wrap:anywhere}.sample{padding:14px}.ask-form{padding-left:16px}}
+/* phone on its side: the chat takes the whole screen */
+@media (max-height:500px){
+  .chat-win{inset:var(--chat-y,0px) 0 auto;width:100%;max-height:none;height:var(--chat-h,100dvh);border-radius:0;border:0}
+}
+/* the chat button must not sit on the form's Continue button */
+@media (max-width:720px){body:has(.apply) .fab{display:none}}
