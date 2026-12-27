@@ -1,0 +1,472 @@
+[
+ {
+  "slug": "arusha",
+  "name": "Arusha",
+  "region": "Arusha",
+  "address": [
+   "1st Floor Samit Centre Bldg",
+   "Opposite Kilombero Market",
+   "P.O. Box 14161, Arusha"
+  ],
+  "phones": [
+   "0754038222",
+   "0686604584"
+  ],
+  "email": "arusha@amachagroup.com",
+  "lat": -3.3731,
+  "lng": 36.6942
+ },
+ {
+  "slug": "babati",
+  "name": "Babati",
+  "region": "Manyara",
+  "address": [
+   "1st Floor Dodoma Transport Building",
+   "Market Street",
+   "P.O. Box 603, Babati – Manyara"
+  ],
+  "phones": [
+   "0659756319"
+  ],
+  "email": "babati@amachagroup.com",
+  "lat": -4.2117,
+  "lng": 35.7475
+ },
+ {
+  "slug": "corporate",
+  "name": "Corporate",
+  "region": "Dar es Salaam",
+  "address": [
+   "Mikocheni Industrial Area",
+   "Plot 69 Block C",
+   "P.O. Box 12719, Dar es Salaam"
+  ],
+  "phones": [
+   "0762065497",
+   "0693675502"
+  ],
+  "email": "kinondoni@amachagroup.com",
+  "lat": -6.765,
+  "lng": 39.245
+ },
+ {
+  "slug": "dodoma",
+  "name": "Dodoma",
+  "region": "Dodoma",
+  "address": [
+   "1st Floor Kisangani Building",
+   "Mwanza Road",
+   "P.O. Box 2747, Dodoma"
+  ],
+  "phones": [
+   "0767458919",
+   "0684513074"
+  ],
+  "email": "dodoma@amachagroup.com",
+  "lat": -6.173,
+  "lng": 35.7416
+ },
+ {
+  "slug": "handeni",
+  "name": "Handeni",
+  "region": "Tanga",
+  "address": [
+   "Kivesa St. near NMB Bank",
+   "Kilindi Road",
+   "P.O. Box 283, Handeni – Tanga"
+  ],
+  "phones": [
+   "0767467886"
+  ],
+  "email": "handeni@amachagroup.com",
+  "lat": -5.4294,
+  "lng": 38.0206
+ },
+ {
+  "slug": "ifakara",
+  "name": "Ifakara",
+  "region": "Morogoro",
+  "address": [
+   "1st Floor Gulimali Building",
+   "Opp. Ifakara Internet Cafe",
+   "P.O. Box 178, Ifakara-Morogoro"
+  ],
+  "phones": [
+   "0677073386"
+  ],
+  "email": "ifakara@amachagroup.com",
+  "lat": -8.1333,
+  "lng": 36.6833
+ },
+ {
+  "slug": "kinondoni",
+  "name": "Kinondoni",
+  "region": "Dar es Salaam",
+  "address": [
+   "Mikocheni Industrial Area",
+   "Plot 69 Block C",
+   "P.O. Box 12719, Dar es Salaam"
+  ],
+  "phones": [
+   "0762065497",
+   "0693675502"
+  ],
+  "email": "kinondoni@amachagroup.com",
+  "lat": -6.765,
+  "lng": 39.245
+ },
+ {
+  "slug": "kigogo",
+  "name": "Kigogo",
+  "region": "Dar es Salaam",
+  "address": [
+   "Mti Pesa Bus Stand",
+   "Matokeo Street",
+   "P.O. Box 12719, Dar es Salaam"
+  ],
+  "phones": [
+   "0788024207"
+  ],
+  "email": "kigogo@amachagroup.com",
+  "lat": -6.817,
+  "lng": 39.25
+ },
+ {
+  "slug": "korogwe",
+  "name": "Korogwe",
+  "region": "Tanga",
+  "address": [
+   "Arusha Road, Mbeza Street",
+   "Opp. CRDB Bank",
+   "P.O. Box 83, Korogwe – Tanga"
+  ],
+  "phones": [
+   "0767469724"
+  ],
+  "email": "korogwe@amachagroup.com",
+  "lat": -5.1558,
+  "lng": 38.4503
+ },
+ {
+  "slug": "lindi",
+  "name": "Lindi",
+  "region": "Lindi",
+  "address": [
+   "Ilulu Saccos Building",
+   "Near Main Bus Stand",
+   "P.O. Box 118, Lindi"
+  ],
+  "phones": [
+   "0712232400"
+  ],
+  "email": "lindi@amachagroup.com",
+  "lat": -9.9971,
+  "lng": 39.7165
+ },
+ {
+  "slug": "lushoto",
+  "name": "Lushoto",
+  "region": "Tanga",
+  "address": [
+   "Behind NMB Bank",
+   "Beside TANESCO",
+   "P.O. Box 147, Lushoto – Tanga"
+  ],
+  "phones": [
+   "0767470751",
+   "0684513096"
+  ],
+  "email": "lushoto@amachagroup.com",
+  "lat": -4.7864,
+  "lng": 38.2906
+ },
+ {
+  "slug": "mahenge",
+  "name": "Mahenge",
+  "region": "Morogoro",
+  "address": [
+   "Opp. Mahenge main Market",
+   "P.O. Box 125",
+   "Mahenge – Morogoro"
+  ],
+  "phones": [
+   "0767937477"
+  ],
+  "email": "mahenge@amachagroup.com",
+  "lat": -8.6833,
+  "lng": 36.7167
+ },
+ {
+  "slug": "manyoni",
+  "name": "Manyoni",
+  "region": "Singida",
+  "address": [
+   "Market Street",
+   "P.O. Box 65",
+   "Manyoni – Singida"
+  ],
+  "phones": [
+   "0767495816"
+  ],
+  "email": "manyoni@amachagroup.com",
+  "lat": -5.7472,
+  "lng": 34.8333
+ },
+ {
+  "slug": "masasi",
+  "name": "Masasi",
+  "region": "Mtwara",
+  "address": [],
+  "phones": [
+   "0753727399"
+  ],
+  "email": "info@amachagroup.com",
+  "lat": -10.7167,
+  "lng": 38.8
+ },
+ {
+  "slug": "mbinga",
+  "name": "Mbinga",
+  "region": "Ruvuma",
+  "address": [
+   "Opp. Mbinga Main Bus Stand",
+   "P.O. Box 226, Mbinga – Ruvuma"
+  ],
+  "phones": [
+   "0767482386"
+  ],
+  "email": "mbinga@amachagroup.com",
+  "lat": -10.9333,
+  "lng": 35.0167
+ },
+ {
+  "slug": "mbulu",
+  "name": "Mbulu",
+  "region": "Manyara",
+  "address": [
+   "Migombani Area",
+   "Opp. Football Field",
+   "P.O. Box 115",
+   "Mbulu – Manyara"
+  ],
+  "phones": [
+   "0684513046"
+  ],
+  "email": "mbulu@amachagroup.com",
+  "lat": -3.85,
+  "lng": 35.5333
+ },
+ {
+  "slug": "morogoro",
+  "name": "Morogoro",
+  "region": "Morogoro",
+  "address": [
+   "Masika Bus Stop",
+   "P.O. Box 1875, Morogoro"
+  ],
+  "phones": [
+   "0753727399"
+  ],
+  "email": "morogoro@amachagroup.com",
+  "lat": -6.821,
+  "lng": 37.6612
+ },
+ {
+  "slug": "moshi",
+  "name": "Moshi",
+  "region": "Kilimanjaro",
+  "address": [
+   "Old Sigara Road",
+   "Opposite Pandya Tea Cafe",
+   "P.O. Box 8111, Moshi – Kilimanjaro"
+  ],
+  "phones": [
+   "0764154046",
+   "0788778377"
+  ],
+  "email": "moshi@amachagroup.com",
+  "lat": -3.3349,
+  "lng": 37.3404
+ },
+ {
+  "slug": "mtwara",
+  "name": "Mtwara",
+  "region": "Mtwara",
+  "address": [
+   "1st Floor, Sokoine House",
+   "P.O. Box 1000, Mtwara"
+  ],
+  "phones": [
+   "0744504030"
+  ],
+  "email": "mtwara@amachagroup.com",
+  "lat": -10.2667,
+  "lng": 40.1833
+ },
+ {
+  "slug": "namtumbo",
+  "name": "Namtumbo",
+  "region": "Ruvuma",
+  "address": [
+   "Rwinga Street",
+   "Opp. NMB Bank",
+   "P.O. Box 63",
+   "Namtumbo – Ruvuma"
+  ],
+  "phones": [
+   "0767482254"
+  ],
+  "email": "namtumbo@amachagroup.com",
+  "lat": -10.55,
+  "lng": 36.1
+ },
+ {
+  "slug": "njombe",
+  "name": "Njombe",
+  "region": "Njombe",
+  "address": [
+   "Chaugingi Area",
+   "Idundilanga Street",
+   "Opposite TANESCO Building",
+   "P.O. Box 994, Njombe"
+  ],
+  "phones": [
+   "0767594149",
+   "0684513036"
+  ],
+  "email": "njombe@amachagroup.com",
+  "lat": -9.3333,
+  "lng": 34.7667
+ },
+ {
+  "slug": "nyasa",
+  "name": "Nyasa",
+  "region": "Ruvuma",
+  "address": [
+   "Near CRDB Bank",
+   "P.O. Box 85",
+   "Nyasa – Ruvuma"
+  ],
+  "phones": [
+   "0753315455"
+  ],
+  "email": "nyasa@amachagroup.com",
+  "lat": -11.2833,
+  "lng": 34.7667
+ },
+ {
+  "slug": "same",
+  "name": "Same",
+  "region": "Kilimanjaro",
+  "address": [
+   "Amacha Street",
+   "P.O. Box 332, Same"
+  ],
+  "phones": [
+   "0767470679"
+  ],
+  "email": "same@amachagroup.com",
+  "lat": -4.0667,
+  "lng": 37.7333
+ },
+ {
+  "slug": "singida",
+  "name": "Singida",
+  "region": "Singida",
+  "address": [
+   "Dodoma – Mwanza Road",
+   "Near Singida Police Station",
+   "P.O. Box 26, Singida"
+  ],
+  "phones": [
+   "0753667667"
+  ],
+  "email": "singida@amachagroup.com",
+  "lat": -4.8163,
+  "lng": 34.7436
+ },
+ {
+  "slug": "songea",
+  "name": "Songea",
+  "region": "Ruvuma",
+  "address": [
+   "Lutheran Church Area",
+   "P.O. Box 281",
+   "Songea – Ruvuma"
+  ],
+  "phones": [
+   "0767594110"
+  ],
+  "email": "songea@amachagroup.com",
+  "lat": -10.6833,
+  "lng": 35.65
+ },
+ {
+  "slug": "tabora",
+  "name": "Tabora",
+  "region": "Tabora",
+  "address": [
+   "Near Chuo cha Ulinzi",
+   "Kitete Road",
+   "P.O. Box 104, Tabora"
+  ],
+  "phones": [
+   "0753462214"
+  ],
+  "email": "tabora@amachagroup.com",
+  "lat": -5.0167,
+  "lng": 32.8
+ },
+ {
+  "slug": "tanga",
+  "name": "Tanga",
+  "region": "Tanga",
+  "address": [
+   "Behind NBC Bank",
+   "Market St. Near TAWODE",
+   "P.O. Box 30, Tanga"
+  ],
+  "phones": [
+   "0756281462",
+   "0716851787"
+  ],
+  "email": "tanga@amachagroup.com",
+  "lat": -5.0689,
+  "lng": 39.0988
+ },
+ {
+  "slug": "tunduru",
+  "name": "Tunduru",
+  "region": "Ruvuma",
+  "address": [
+   "Shariff Area, Nalasi Road",
+   "Opp. Cross Road Petrol Station",
+   "P.O. Box 468",
+   "Tunduru – Ruvuma"
+  ],
+  "phones": [
+   "0757370261",
+   "0786353519"
+  ],
+  "email": "tunduru@amachagroup.com",
+  "lat": -11.1,
+  "lng": 37.35
+ },
+ {
+  "slug": "urambo",
+  "name": "Urambo",
+  "region": "Tabora",
+  "address": [
+   "Boma Village Area",
+   "Opp. NMB Bank",
+   "P.O. Box 310",
+   "Urambo – Tabora"
+  ],
+  "phones": [
+   "0742341289"
+  ],
+  "email": "urambo@amachagroup.com",
+  "lat": -5.0667,
+  "lng": 32.05
+ }
+]
