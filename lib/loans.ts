@@ -20,7 +20,7 @@ export const loans: Loan[] = [
     headline: "Borrow against your salary, not your savings",
     summary: "For anyone earning a monthly salary in government or the private sector, including people commercial banks turn away because of salary size.",
     min: 50_000, max: 200_000_000, example: 3_000_000,
-    image: "/img/salary.webp", alt: "Woman at her desk on the phone, writing notes", focus: "62% 30%",
+    image: "/img/salary.webp", alt: "Woman at her desk on the phone, writing notes", focus: "62% 8%",
     uses: ["School fees", "House rent", "Medical bills", "Personal development"],
     points: [
       ["Open to small salaries", "The loan was designed for lower-income employees that commercial banks often decline."],
@@ -58,7 +58,7 @@ export const loans: Loan[] = [
     headline: "Retired from work, not from plans",
     summary: "For pensionable retirees who want quick, dependable access to cash, with someone to guide them through each step.",
     min: 100_000, max: 15_000_000, example: 2_000_000,
-    image: "/img/pensioner.webp", alt: "Smiling older man with glasses in a library", focus: "55% 30%",
+    image: "/img/pensioner.webp", alt: "Smiling older man with glasses in a library", focus: "55% 18%",
     uses: ["Household expenses", "Family support", "Personal projects", "Emergencies"],
     points: [
       ["Built around a pension", "Terms are set with your pension income in mind."],
@@ -75,14 +75,14 @@ export const loans: Loan[] = [
     slug: "corporate", name: "Corporate Loan", swahili: "Mkopo wa biashara",
     who: "Business owners and companies",
     headline: "Put your title deed to work and keep the property",
-    summary: "Business finance up to TZS 250 million, secured against land, buildings or a vehicle that stays in your name.",
+    summary: "Business finance up to TZS 250,000,000, secured against land, buildings or a vehicle that stays in your name.",
     min: 2_000_000, max: 250_000_000, example: 50_000_000,
-    image: "/img/corporate.webp", alt: "Businessman in a light suit, arms folded", focus: "50% 25%",
+    image: "/img/corporate.webp", alt: "Businessman in a light suit, arms folded", focus: "50% 8%",
     uses: ["Stock", "Equipment", "New premises", "Operating costs"],
     points: [
       ["You keep the asset", "Your land or car is security for the loan. You do not have to sell it."],
       ["Repayments that match cash flow", "Plans are arranged around how money moves through your business."],
-      ["Up to TZS 250 million", "Our largest loan, processed within 24 hours of a complete application."],
+      ["Up to TZS 250,000,000", "Our largest loan, processed within 24 hours of a complete application."],
     ],
     body: [
       "The Corporate Loan is secured against a title deed, a vehicle or other immovable property. You release capital from what you own and carry on owning it.",

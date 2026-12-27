@@ -6,8 +6,8 @@ import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { company, tel } from "@/lib/company";
 
-const links = [["Loans", "/loans"], ["ESS", "/ess"], ["Branches", "/branches"], ["About", "/about"], ["Help", "/faqs"], ["Contact", "/contact"]];
-const Logo = () => <Link href="/" className="logo"><Image src="/img/logo-light.webp" alt="Amacha Credit home" width={560} height={386} sizes="80px" loading="eager" /></Link>;
+const links = [["Loans", "/loans"], ["Calculator", "/calculator"], ["ESS", "/ess"], ["Branches", "/branches"], ["About", "/about"], ["Help", "/faqs"], ["Contact", "/contact"]];
+const Logo = () => <Link href="/" className="logo"><Image src="/img/logo-dark.webp" alt="Amacha Credit home" width={535} height={369} sizes="80px" loading="eager" /></Link>;
 
 export function Header() {
   const path = usePathname();
@@ -32,13 +32,13 @@ export function Header() {
       </div>
       <button className="menu-btn" onClick={() => setOpen(true)} aria-label="Open menu" aria-expanded={open}><Menu size={20} strokeWidth={1.75} /></button>
       {open && (
-        <div className="menu dark" role="dialog" aria-modal="true" aria-label="Menu">
+        <div className="menu sun" role="dialog" aria-modal="true" aria-label="Menu">
           <div style={{ display: "flex", alignItems: "center" }}>
             <Logo />
             <button autoFocus className="menu-btn" onClick={() => setOpen(false)} aria-label="Close menu"><X size={20} strokeWidth={1.75} /></button>
           </div>
           <nav aria-label="Mobile">
-            {[...links, ["Journal", "/journal"], ["Assistant", "/assistant"]].map(([l, h]) => <Link key={h} href={h} onClick={() => setOpen(false)}>{l}</Link>)}
+            {[...links, ["Journal", "/journal"], ["Let’s chat", "/assistant"]].map(([l, h]) => <Link key={h} href={h} onClick={() => setOpen(false)}>{l}</Link>)}
           </nav>
           <div className="row"><Link href="/apply" className="btn2 primary" onClick={() => setOpen(false)}>Apply for a loan</Link><a className="btn2" href={tel(company.marketingPhone)}>{company.marketingPhone}</a></div>
         </div>

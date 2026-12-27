@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ArrowUpRight, Plus } from "lucide-react";
 import { Header } from "./header";
 import { loans, type Loan } from "@/lib/loans";
-import { short } from "@/lib/calc";
+import { range } from "@/lib/calc";
 
 export function Btn({ href, children, solid }: { href: string; children: React.ReactNode; solid?: boolean }) {
   return (
@@ -18,8 +18,9 @@ export const Bands = () => <div className="bands" aria-hidden><i /><i /><i /></d
 
 export function PageHead({ title, intro, children }: { title: string; intro?: string; children?: React.ReactNode }) {
   return (
-    <div className="panel dark">
+    <div className="panel sun">
       <Header />
+      <Bands />
       <div className="page-in">
         <h1>{title}</h1>
         {intro && <p className="lede">{intro}</p>}
@@ -32,12 +33,13 @@ export function PageHead({ title, intro, children }: { title: string; intro?: st
 export function LoanCard({ loan, wide }: { loan: Loan; wide?: boolean }) {
   return (
     <Link href={`/loans/${loan.slug}`} className={wide ? "loan wide" : "loan"}>
-      <Image src={loan.image} alt={loan.alt} width={1600} height={918} sizes="(max-width:720px) 100vw, 720px" style={{ objectPosition: loan.focus }} />
-      <h3>{loan.name}</h3>
-      <p>{loan.who}</p>
-      <div className="loan-foot">
-        <span className="num">TZS {short(loan.min)} to {short(loan.max)}</span>
-        <span className="circ" aria-hidden><ArrowUpRight size={18} strokeWidth={1.75} /></span>
+      <div className="loan-pic"><Image src={loan.image} alt={loan.alt} width={1600} height={918} sizes="(max-width:720px) 100vw, 720px" style={{ objectPosition: loan.focus }} /></div>
+      <div className="loan-body">
+        <div><h3>{loan.name}</h3><p>{loan.who}</p></div>
+        <div className="loan-foot">
+          <span className="num">{range(loan.min, loan.max)}</span>
+          <span className="circ" aria-hidden><ArrowUpRight size={18} strokeWidth={1.75} /></span>
+        </div>
       </div>
     </Link>
   );
@@ -72,7 +74,7 @@ export function Cta({ title = "Tell us what you need. We answer within a day", h
         <div className="cta-copy">
           <h2>{title}</h2>
           <p className="lede">Start online in a few minutes, or walk into the branch nearest you.</p>
-          <div className="row"><Btn href={href}>Start an application</Btn><Link className="btn2" href="/branches">Find a branch</Link></div>
+          <div className="row"><Btn href={href}>Start an application</Btn><Link className="btn2" href="/calculator">Calculate repayments</Link></div>
         </div>
         <div className="cta-fig"><Image src="/img/cut/peter-makire.webp" alt="Amacha Credit staff member in a branded shirt" width={584} height={785} sizes="420px" /></div>
       </section>

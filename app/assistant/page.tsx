@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { Header } from "@/components/header";
 import { Chat } from "@/components/chat";
 import { company, tel } from "@/lib/company";
-export const metadata: Metadata = { title: "Assistant" };
+export const metadata: Metadata = { title: "Let’s chat" };
 export default function Assistant() {
   return (
     <>
-      <div className="bar dark"><Header /></div>
+      <div className="bar sun"><Header /></div>
       <h1 className="sr">Amacha assistant</h1>
       <div className="assistant-page">
         <aside className="aside">

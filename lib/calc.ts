@@ -14,6 +14,8 @@ export function repayment(amount: number, months: number, rate = MONTHLY_RATE) {
   const total = monthly * months;
   return { monthly, total, interest: total - amount, schedule };
 }
-export const tzs = (n: number) => "TZS " + Math.round(n).toLocaleString("en-US");
-export const short = (n: number) =>
-  n >= 1e6 ? `${+(n / 1e6).toFixed(1)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : String(n);
+/** The largest loan a monthly payment can carry. */
+export const borrowable = (pay: number, months: number, rate = MONTHLY_RATE) => (pay * (1 - Math.pow(1 + rate, -months))) / rate;
+export const full = (n: number) => Math.round(n).toLocaleString("en-US");
+export const tzs = (n: number) => "TZS " + full(n);
+export const range = (min: number, max: number) => `${tzs(min)} to ${full(max)}`;

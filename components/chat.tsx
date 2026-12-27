@@ -1,8 +1,9 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
-import { ArrowUp, Check, Maximize2, MessageCircle, RotateCcw, Square, X } from "lucide-react";
+import { ArrowUp, Check, Maximize2, RotateCcw, Square, X } from "lucide-react";
 import type { Card, ChatEvent, ChatMessage } from "@/lib/chat-types";
 import { branches, company, phone, tel } from "@/lib/company";
 import { getLoan } from "@/lib/loans";
@@ -73,6 +74,8 @@ export function ChatProvider({ children }: { children: React.ReactNode }) {
   return <ChatCtx.Provider value={{ messages, busy, open, setOpen, send, stop, reset }}>{children}</ChatCtx.Provider>;
 }
 
+const LogoPlate = () => <span className="logo-plate"><Image src="/img/logo-dark.webp" alt="" width={535} height={369} sizes="80px" loading="eager" /></span>;
+
 function inline(s: string) {
   return s.replace(/(^|[^*])\*([^*\s][^*]*)\*(?!\*)/g, "$1$2").split(/(\*\*[^*]+\*\*|\[[^\]]+\]\((?:https?:\/\/|\/)[^)\s]+\))/g).map((p, i) => {
     if (p.startsWith("**") && p.endsWith("**") && p.length > 4) return <strong key={i}>{p.slice(2, -2)}</strong>;
@@ -134,9 +137,9 @@ function CardView({ card }: { card: Card }) {
 
 const starters = {
   en: { hi: "How can we help?", sub: "Ask about loans, repayments, documents or your nearest branch.", ph: "Write your question", wait: "Writing", fine: "Answers are general guidance. Never share your NIDA number, PIN or password here.",
-    q: ["What would 5 million cost me over 12 months?", "I’m a teacher. Which loan suits me?", "Where is the Songea branch?", "What documents do I need for a business loan?"] },
+    q: ["What would TZS 5,000,000 cost me over 12 months?", "I’m a teacher. Which loan suits me?", "Where is the Songea branch?", "What documents do I need for a business loan?"] },
   sw: { hi: "Tukusaidie nini?", sub: "Uliza kuhusu mikopo, marejesho, nyaraka au tawi lililo karibu nawe.", ph: "Andika swali lako", wait: "Inaandika", fine: "Majibu ni mwongozo wa jumla. Usitume namba ya NIDA, PIN au nywila hapa.",
-    q: ["Nikikopa milioni 5 kwa miezi 12 nitalipa kiasi gani?", "Mimi ni mwalimu. Mkopo gani unanifaa?", "Tawi la Songea liko wapi?", "Nahitaji nyaraka gani kwa mkopo wa biashara?"] },
+    q: ["Nikikopa TZS 5,000,000 kwa miezi 12 nitalipa kiasi gani?", "Mimi ni mwalimu. Mkopo gani unanifaa?", "Tawi la Songea liko wapi?", "Nahitaji nyaraka gani kwa mkopo wa biashara?"] },
 };
 
 export function Chat({ onClose }: { onClose?: () => void }) {
@@ -149,8 +152,9 @@ export function Chat({ onClose }: { onClose?: () => void }) {
   const submit = () => { if (!busy && v.trim()) { send(v); setV(""); } };
   return (
     <div className="chat">
-      <div className="chat-head dark">
-        <div><b>Amacha assistant</b><small>Automated. Kiswahili and English</small></div>
+      <div className="chat-head sun">
+        <LogoPlate />
+        <div><b>Let’s chat</b><small>Kiswahili and English, automated</small></div>
         <div className="tools">
           {messages.length > 0 && <button className="icon-btn" onClick={reset} aria-label="Start a new chat" title="New chat"><RotateCcw size={18} strokeWidth={1.75} /></button>}
           {onClose && <Link className="icon-btn" href="/assistant" onClick={onClose} aria-label="Open full page" title="Full page"><Maximize2 size={18} strokeWidth={1.75} /></Link>}
@@ -197,7 +201,7 @@ export function ChatWidget() {
   if (path === "/assistant") return null;
   return open
     ? <div className="chat-win" role="dialog" aria-label="Amacha assistant"><Chat onClose={() => setOpen(false)} /></div>
-    : <button className="fab" aria-label="Ask us" onClick={() => setOpen(true)}><MessageCircle size={20} strokeWidth={1.75} aria-hidden />Ask us</button>;
+    : <button className="fab" onClick={() => setOpen(true)}><LogoPlate />Let’s chat</button>;
 }
 
 export function AskBox() {
@@ -207,7 +211,7 @@ export function AskBox() {
   return (
     <div style={{ display: "grid", gap: 16 }}>
       <form className="ask-form" onSubmit={(e) => { e.preventDefault(); go(v); }}>
-        <input value={v} onChange={(e) => setV(e.target.value)} placeholder="Nataka kukopa milioni 2" aria-label="Ask the assistant" maxLength={1000} />
+        <input value={v} onChange={(e) => setV(e.target.value)} placeholder="Nataka kukopa TZS 2,000,000" aria-label="Ask the assistant" maxLength={1000} />
         <button className="send" disabled={!v.trim() || busy} aria-label="Send"><ArrowUp size={20} strokeWidth={2} /></button>
       </form>
       <div className="prompts">{["Tawi la Njombe liko wapi?", "Can I take longer than 12 months?", "How do I apply in ESS?"].map((q) => <button key={q} onClick={() => go(q)}>{q}</button>)}</div>

@@ -4,35 +4,25 @@ import { Header } from "@/components/header";
 import { Bands, Btn, Cta, Faq, LoanGrid } from "@/components/ui";
 import { Calculator } from "@/components/calculator";
 import { BranchFinder } from "@/components/branch-finder";
+import { Promos } from "@/components/promos";
 import { AskBox } from "@/components/chat";
 import { branches, company, essSteps, faqs, team } from "@/lib/company";
-import { repayment, tzs } from "@/lib/calc";
 
 const lineup = ["leny-adony", "nizar-badru", "getrude-mpanda", "maureen-mlula", "lucia-kityamwi"].map((s) => team.find((t) => t.slug === s)!);
 const dims: Record<string, [number, number]> = { "leny-adony": [501, 779], "nizar-badru": [517, 788], "getrude-mpanda": [429, 793], "maureen-mlula": [567, 777], "lucia-kityamwi": [423, 777] };
 
 export default function Home() {
-  const offer = repayment(5_000_000, 12);
   return (
     <>
-      <div className="panel hero dark">
+      <div className="panel hero sun">
         <Header />
-        <Bands />
         <div className="hero-in">
           <div className="hero-copy">
-            <h1 className="rise">Loans up to 250 million, in 24 hours</h1>
+            <h1 className="rise">Loans up to <span className="nb">TZS 250,000,000</span> <span className="nb">in 24 hours</span></h1>
             <p className="lede rise d1">For teachers and nurses, retirees and business owners across Tanzania. Interest is 3.5% a month on the reducing balance, so it falls with every instalment.</p>
-            <div className="row rise d2"><Btn href="/apply">Apply for a loan</Btn><Link href="#calculator" className="btn2">Work out repayments</Link></div>
+            <div className="row rise d2"><Btn href="/apply">Apply for a loan</Btn><Link href="/calculator" className="btn2">Loan calculator</Link></div>
           </div>
-          <div className="hero-fig">
-            <Image className="person" src="/img/cut/theresia-fungo.webp" alt="Theresia Fungo, Loan Manager at Amacha Credit" width={528} height={783} sizes="(max-width:720px) 300px, 480px" quality={88} preload />
-            <div className="nametag">Theresia Fungo<span>Loan Manager</span></div>
-            <div className="offer num rise d3">
-              <span className="t">Mipango Loan</span>
-              <div className="big">TZS 5,000,000</div>
-              <dl><div><dt>Each month</dt><dd>{tzs(offer.monthly)}</dd></div><div><dt>For</dt><dd>12 months</dd></div></dl>
-            </div>
-          </div>
+          <Promos />
         </div>
         <div className="dock num">
           <div><strong>2010</strong><span>Lending since</span></div>
@@ -46,7 +36,7 @@ export default function Home() {
       <section className="section wrap calc-sec" id="calculator">
         <div className="head on-light">
           <h2>Know the cost before you sign</h2>
-          <p className="lede">You pay interest only on what you still owe. Move the sliders and watch the orange part shrink, month after month.</p>
+          <p className="lede">You pay interest only on what you still owe. Move the sliders and watch the blue part shrink, month after month.</p>
           <p className="lede">Most loans run for up to 12 months. If you need longer, your branch can arrange it.</p>
         </div>
         <Calculator />
@@ -58,7 +48,7 @@ export default function Home() {
       </section>
 
       <section className="section wrap">
-        <div className="ess on-light">
+        <div className="ess sun">
           <div className="head" style={{ margin: 0 }}>
             <h2>Work for the Government? Apply from the ESS portal</h2>
             <p className="lede">Amacha Credit is listed in e-Mkopo. Sign in with your check number, choose us and send your request without visiting a branch.</p>
@@ -74,9 +64,9 @@ export default function Home() {
       </section>
 
       <section className="section wrap">
-        <div className="wall dark">
+        <div className="wall sun">
           <Bands />
-          <div className="head"><h2>You deal with a person, not a queue number</h2><p className="lede" style={{ color: "rgba(255,255,255,.86)" }}>These are some of the people who handle loans at Amacha Credit, at head office and through ESS.</p><Link className="btn2" style={{ justifySelf: "start" }} href="/about/team">Meet the team</Link></div>
+          <div className="head"><h2>You deal with a person, not a queue number</h2><p className="lede">These are some of the people who handle loans at Amacha Credit, at head office and through ESS.</p><Link className="btn2" style={{ justifySelf: "start" }} href="/about/team">Meet the team</Link></div>
           <div className="lineup">
             {lineup.map((t) => <figure key={t.slug}><Image src={`/img/cut/${t.slug}.webp`} alt={t.name} width={dims[t.slug][0]} height={dims[t.slug][1]} sizes="300px" /><figcaption>{t.name}<span>{t.role}</span></figcaption></figure>)}
           </div>
@@ -87,9 +77,9 @@ export default function Home() {
         <div className="head" style={{ margin: 0 }}>
           <h2>Uliza kwa Kiswahili, or ask in English</h2>
           <p className="lede">Our assistant works out instalments, lists the documents you need and finds your branch, at any hour.</p>
-          <Link href="/assistant" className="link" style={{ justifySelf: "start" }}>Open the full assistant</Link>
+          <Link href="/assistant" className="link" style={{ justifySelf: "start" }}>Open the full chat</Link>
         </div>
-        <div className="sample"><AskBox /></div>
+        <div className="sample sun"><AskBox /></div>
       </section>
 
       <section className="wrap two" style={{ paddingBottom: "clamp(72px,9vw,128px)" }}>

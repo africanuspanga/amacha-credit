@@ -19,6 +19,8 @@ The site works without a key, but the assistant will only show a phone number. G
 - `lib/company.ts`: contacts, hours, team, questions and answers
 - `lib/loans.ts`: the four loans, their limits and documents
 - `lib/calc.ts`: repayment formula, 3.5% a month on the reducing balance
+- `components/calculator.tsx`: the loan calculator, used on `/calculator`, the home page and every loan page
+- `components/promos.tsx`: the scrolling offers on the home page
 - `lib/assistant.ts`: what the assistant knows and the tools it can use
 - `app/api/chat/route.ts`: the assistant's server route
 - `content/`: branches, articles and legal pages

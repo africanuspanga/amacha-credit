@@ -16,7 +16,7 @@ export function OpenNow() {
   useEffect(() => { set(status()); const t = setInterval(() => set(status()), 60_000); return () => clearInterval(t); }, []);
   return (
     <span style={{ display: "inline-flex", alignItems: "center", gap: 10, minHeight: 26 }}>
-      {s && <><i style={{ width: 8, height: 8, borderRadius: 4, background: s.open ? "#4cc38a" : "#eb632b" }} aria-hidden />{s.text}</>}
+      {s && <><i style={{ width: 12, height: 12, borderRadius: 6, border: "2px solid #fff", background: s.open ? "#128a50" : "#062030" }} aria-hidden />{s.text}</>}
     </span>
   );
 }

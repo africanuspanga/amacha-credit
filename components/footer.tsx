@@ -6,17 +6,17 @@ import { OpenNow } from "./open-now";
 
 export function Footer() {
   return (
-    <footer className="foot dark">
+    <footer className="foot sun">
       <div className="wrap">
         <div className="foot-grid">
           <div style={{ display: "grid", gap: 20, alignContent: "start", justifyItems: "start" }}>
-            <Image src="/img/logo-light.webp" alt="Amacha Credit" width={560} height={386} style={{ width: 104, height: "auto" }} sizes="110px" />
+            <Image className="foot-logo" src="/img/logo-dark.webp" alt="Amacha Credit" width={535} height={369} sizes="140px" />
             <p style={{ maxWidth: "24em" }}>{company.address.join(", ")}</p>
             <OpenNow />
           </div>
           <div><h4>Loans</h4><ul>
             {loans.map((l) => <li key={l.slug}><Link href={`/loans/${l.slug}`}>{l.name}</Link></li>)}
-            <li><Link href="/ess">Borrow through ESS</Link></li><li><Link href="/apply">Apply online</Link></li>
+            <li><Link href="/calculator">Loan calculator</Link></li><li><Link href="/ess">Borrow through ESS</Link></li><li><Link href="/apply">Apply online</Link></li>
           </ul></div>
           <div><h4>Company</h4><ul>
             {[["About us", "/about"], ["Our team", "/about/team"], ["Branches", "/branches"], ["Community", "/community"], ["Careers", "/careers"], ["Journal", "/journal"], ["Downloads", "/downloads"]].map(([l, h]) => <li key={h}><Link href={h}>{l}</Link></li>)}
@@ -25,7 +25,7 @@ export function Footer() {
             <li><a className="num" href={tel(company.marketingPhone)}>{company.marketingPhone}</a></li>
             <li><a className="num" href={tel(company.receptionPhone)}>{company.receptionPhone}</a></li>
             <li><a href={`mailto:${company.email}`}>{company.email}</a></li>
-            <li><Link href="/assistant">Ask the assistant</Link></li>
+            <li><Link href="/assistant">Let’s chat</Link></li>
             <li><Link href="/faqs">Questions and answers</Link></li>
             <li><Link href="/complaints">Make a complaint</Link></li>
           </ul></div>

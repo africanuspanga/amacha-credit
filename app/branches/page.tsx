@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PageHead } from "@/components/ui";
+import { Cta, PageHead } from "@/components/ui";
 import { BranchFinder } from "@/components/branch-finder";
 import { branches, phone, tel } from "@/lib/company";
 export const metadata: Metadata = { title: "Branches" };
@@ -16,6 +16,7 @@ export default function Branches() {
           <li key={b.slug}><b><Link className="link" href={`/branches/${b.slug}`}>{b.name}</Link></b>{b.address.join(", ") || "Call for directions"}<br /><a className="num" href={tel(b.phones[0])}>{phone(b.phones[0])}</a></li>
         ))}</ul></div>)}
       </section>
+      <Cta />
     </>
   );
 }

@@ -60,7 +60,7 @@ export const essSteps = [
 export const faqs: { q: string; a: string }[] = [
   { q: "What do I need as a government employee?", a: "Copies of your last three months of salary slips and bank statements, your NIDA and your guarantor’s NIDA, your staff ID, and a headed, stamped letter of introduction from your workplace." },
   { q: "What do I need as a business owner?", a: "Six months of bank statements, a valid business licence and TIN, your BRELA registration certificate, Memorandum of Association, tax clearance, three years of annual financial reports, NIDA and passport photos for you and your guarantor, and an asset as security." },
-  { q: "What is the most a business can borrow?", a: "TZS 250 million, through the Corporate Loan." },
+  { q: "What is the most a business can borrow?", a: "TZS 250,000,000, through the Corporate Loan." },
   { q: "How is interest charged?", a: "At 3.5% per month on the reducing balance. You pay interest only on what you still owe, so the interest part of each instalment gets smaller every month." },
   { q: "How long do I have to repay?", a: "12 months for most loans. Longer terms can be arranged, so ask your branch what is possible for you." },
   { q: "Which assets do you accept as security?", a: "A house title deed, a plot title deed, or a vehicle logbook." },

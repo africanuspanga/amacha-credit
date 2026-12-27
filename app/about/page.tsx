@@ -21,7 +21,7 @@ export default function About() {
         <ol className="tl">{timeline.map(([y, t]) => <li key={y}><b className="num">{y}</b><span>{t}</span></li>)}</ol>
       </section>
       <section className="wrap">
-        <div className="cta dark" style={{ gridTemplateColumns: undefined }}>
+        <div className="cta sun" style={{ gridTemplateColumns: undefined }}>
           <div className="cta-copy">
             <h2>Anthony Masero Maboto</h2>
             <p className="lede">Founder, Managing Director and CEO. Born in Muhoji village in Mara Region, he founded Amacha Credit and also leads Udzungwa Bottlers.</p>

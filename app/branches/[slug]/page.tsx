@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PageHead } from "@/components/ui";
+import { Cta, PageHead } from "@/components/ui";
 import { ContactForm } from "@/components/contact-form";
 import { OpenNow } from "@/components/open-now";
 import { branches, company, phone, tel } from "@/lib/company";
@@ -28,6 +28,7 @@ export default async function BranchPage({ params }: P) {
         </div>
         <div><h2 style={{ marginBottom: 28 }}>Write to the branch</h2><ContactForm to={`the ${b.name} branch`} /></div>
       </section>
+      <Cta />
     </>
   );
 }
